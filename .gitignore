@@ -1,0 +1,16 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datos brutos y ficheros pesados
+data/raw/
+data/processed/bicing_bcn_horaria_limpia.parquet
+*.csv
+!reports/metricas_modelos.csv
+
+# Archivos temporales o de sistema
+.DS_Store
+Thumbs.db
